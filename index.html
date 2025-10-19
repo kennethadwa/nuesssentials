@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script type="module" src="./assets/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="./assets/ionicons/ionicons.js"></script>
+  <title>NU Essentials</title>
+
+  <!--
+    - favicon (optional)
+  -->
+  <link rel="icon" href="./assets/images/logo/logo.png" type="image/png">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style-prefix.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+
+  <div class="overlay" data-overlay></div>
+
+  <!--
+    - MODAL
+  -->
+
+  <div class="modal" data-modal>
+
+    <div class="modal-close-overlay" data-modal-overlay></div>
+
+    <div class="modal-content">
+
+      <button class="modal-close-btn" data-modal-close>
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+
+      <div class="newsletter-img">
+        <img src="./assets/images/newsletter.jpg" alt="subscribe newsletter" width="400" height="300">
+      </div>
+
+      <div class="newsletter">
+
+        <form action="#">
+
+          <div class="newsletter-header">
+
+            <h3 class="newsletter-title">25% Discount for NU Lipa Students!</h3>
+
+            <p class="newsletter-desc">
+              Enter your <b>Student No.</b> to claim your discount voucher.
+            </p>
+
+          </div>
+
+          <input type="text" name="email" class="email-field" placeholder="Student No. (eg. 2022-191202)" required>
+
+          <button type="submit" class="btn-newsletter">Submit</button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <!--
+    - NOTIFICATION TOAST
+  -->
+
+  <div class="notification-toast" data-toast>
+
+    <button class="toast-close-btn" data-toast-close>
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+
+    <div class="toast-banner">
+      <img src="./assets/images/products/ballpen.png" alt="Rose Gold Earrings" width="80" height="70">
+    </div>
+
+    <div class="toast-detail">
+
+      <p class="toast-message">
+        A student just bought a
+      </p>
+
+      <p class="toast-title">
+        Ballpen
+      </p>
+
+      <p class="toast-meta">
+        <time datetime="PT2M">2 Minutes</time> ago
+      </p>
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <!--
+    - HEADER
+  -->
+
+  <header>
+
+    <div class="header-top">
+
+      <div class="container">
+
+        <ul class="header-social-container">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+        <div class="header-alert-news">
+          <p>
+            <b>Free Shipping</b>
+            This Week for Order Over - ₱300
+          </p>
+        </div>
+
+        <div class="header-top-actions">
+
+          <select name="currency">
+
+            <option value="php">PHP ₱</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="header-main">
+
+      <div class="container">
+      
+        <a href="#" class="header-logo">
+          <img src="./assets/images/logo/logo.png" alt="NU Essentials Logo" width="60" height="56">
+          <span class="logo-text">NU Essentials</span>
+        </a>
+      
+        <div class="header-search-container">
+          <input type="search" name="search" class="search-field" placeholder="Enter your product name...">
+          <button class="search-btn">
+            <ion-icon name="search-outline"></ion-icon>
+          </button>
+        </div>
+      
+        <div class="header-user-actions">
+          <button class="action-btn">
+            <ion-icon name="person-outline"></ion-icon>
+          </button>
+      
+          <button class="action-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+            <span class="count">0</span>
+          </button>
+      
+          <button class="action-btn">
+            <ion-icon name="bag-handle-outline"></ion-icon>
+            <span class="count">0</span>
+          </button>
+        </div>
+      
+      </div>
+
+
+    </div>
+
+    <nav class="desktop-navigation-menu">
+
+      <div class="container">
+
+        <ul class="desktop-menu-category-list">
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Home</a>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Categories</a>
+
+            <div class="dropdown-panel">
+
+              <ul class="dropdown-panel-list">
+
+                <li class="menu-title">
+                  <a href="#">Electronics</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Desktop</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Laptop</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Camera</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Tablet</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Headphone</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">
+                    <img src="./assets/images/electronics-banner-1.jpg" alt="headphone collection" width="250"
+                      height="119">
+                  </a>
+                </li>
+
+              </ul>
+
+              <ul class="dropdown-panel-list">
+
+                <li class="menu-title">
+                  <a href="#">Men's</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Formal</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Casual</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Sports</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Jacket</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Sunglasses</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">
+                    <img src="./assets/images/mens-banner.jpg" alt="men's fashion" width="250" height="119">
+                  </a>
+                </li>
+
+              </ul>
+
+              <ul class="dropdown-panel-list">
+
+                <li class="menu-title">
+                  <a href="#">Women's</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Formal</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Casual</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Perfume</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Cosmetics</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Bags</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">
+                    <img src="./assets/images/womens-banner.jpg" alt="women's fashion" width="250" height="119">
+                  </a>
+                </li>
+
+              </ul>
+
+              <ul class="dropdown-panel-list">
+
+                <li class="menu-title">
+                  <a href="#">Electronics</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Smart Watch</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Smart TV</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Keyboard</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Mouse</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">Microphone</a>
+                </li>
+
+                <li class="panel-list-item">
+                  <a href="#">
+                    <img src="./assets/images/electronics-banner-2.jpg" alt="mouse collection" width="250" height="119">
+                  </a>
+                </li>
+
+              </ul>
+
+            </div>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Men's</a>
+
+            <ul class="dropdown-list">
+
+              <li class="dropdown-item">
+                <a href="#">Shirt</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Shorts & Jeans</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Safety Shoes</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Wallet</a>
+              </li>
+
+            </ul>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Women's</a>
+
+            <ul class="dropdown-list">
+
+              <li class="dropdown-item">
+                <a href="#">Dress & Frock</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Earrings</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Necklace</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Makeup Kit</a>
+              </li>
+
+            </ul>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Jewelry</a>
+
+            <ul class="dropdown-list">
+
+              <li class="dropdown-item">
+                <a href="#">Earrings</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Couple Rings</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Necklace</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Bracelets</a>
+              </li>
+
+            </ul>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Perfume</a>
+
+            <ul class="dropdown-list">
+
+              <li class="dropdown-item">
+                <a href="#">Clothes Perfume</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Deodorant</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Flower Fragrance</a>
+              </li>
+
+              <li class="dropdown-item">
+                <a href="#">Air Freshener</a>
+              </li>
+
+            </ul>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Blog</a>
+          </li>
+
+          <li class="menu-category">
+            <a href="#" class="menu-title">Hot Offers</a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </nav>
+
+    <div class="mobile-bottom-navigation">
+
+      <button class="action-btn" data-mobile-menu-open-btn>
+        <ion-icon name="menu-outline"></ion-icon>
+      </button>
+
+      <button class="action-btn">
+        <ion-icon name="bag-handle-outline"></ion-icon>
+
+        <span class="count">0</span>
+      </button>
+
+      <button class="action-btn">
+        <ion-icon name="home-outline"></ion-icon>
+      </button>
+
+      <button class="action-btn">
+        <ion-icon name="heart-outline"></ion-icon>
+
+        <span class="count">0</span>
+      </button>
+
+      <button class="action-btn" data-mobile-menu-open-btn>
+        <ion-icon name="grid-outline"></ion-icon>
+      </button>
+
+    </div>
+
+    <nav class="mobile-navigation-menu  has-scrollbar" data-mobile-menu>
+
+      <div class="menu-top">
+        <h2 class="menu-title">Menu</h2>
+
+        <button class="menu-close-btn" data-mobile-menu-close-btn>
+          <ion-icon name="close-outline"></ion-icon>
+        </button>
+      </div>
+
+      <ul class="mobile-menu-category-list">
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Home</a>
+        </li>
+
+        <li class="menu-category">
+
+          <button class="accordion-menu" data-accordion-btn>
+            <p class="menu-title">Men's</p>
+
+            <div>
+              <ion-icon name="add-outline" class="add-icon"></ion-icon>
+              <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+            </div>
+          </button>
+
+          <ul class="submenu-category-list" data-accordion>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Shirt</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Shorts & Jeans</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Safety Shoes</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Wallet</a>
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li class="menu-category">
+
+          <button class="accordion-menu" data-accordion-btn>
+            <p class="menu-title">Women's</p>
+
+            <div>
+              <ion-icon name="add-outline" class="add-icon"></ion-icon>
+              <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+            </div>
+          </button>
+
+          <ul class="submenu-category-list" data-accordion>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Dress & Frock</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Earrings</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Necklace</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Makeup Kit</a>
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li class="menu-category">
+
+          <button class="accordion-menu" data-accordion-btn>
+            <p class="menu-title">Jewelry</p>
+
+            <div>
+              <ion-icon name="add-outline" class="add-icon"></ion-icon>
+              <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+            </div>
+          </button>
+
+          <ul class="submenu-category-list" data-accordion>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Earrings</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Couple Rings</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Necklace</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Bracelets</a>
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li class="menu-category">
+
+          <button class="accordion-menu" data-accordion-btn>
+            <p class="menu-title">Perfume</p>
+
+            <div>
+              <ion-icon name="add-outline" class="add-icon"></ion-icon>
+              <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+            </div>
+          </button>
+
+          <ul class="submenu-category-list" data-accordion>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Clothes Perfume</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Deodorant</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Flower Fragrance</a>
+            </li>
+
+            <li class="submenu-category">
+              <a href="#" class="submenu-title">Air Freshener</a>
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Blog</a>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Hot Offers</a>
+        </li>
+
+      </ul>
+
+      <div class="menu-bottom">
+
+        <ul class="menu-category-list">
+
+          <li class="menu-category">
+
+            <button class="accordion-menu" data-accordion-btn>
+              <p class="menu-title">Language</p>
+
+              <ion-icon name="caret-back-outline" class="caret-back"></ion-icon>
+            </button>
+
+            <ul class="submenu-category-list" data-accordion>
+
+              <li class="submenu-category">
+                <a href="#" class="submenu-title">English</a>
+              </li>
+
+              <li class="submenu-category">
+                <a href="#" class="submenu-title">Espa&ntilde;ol</a>
+              </li>
+
+              <li class="submenu-category">
+                <a href="#" class="submenu-title">Fren&ccedil;h</a>
+              </li>
+
+            </ul>
+
+          </li>
+
+          <li class="menu-category">
+            <button class="accordion-menu" data-accordion-btn>
+              <p class="menu-title">Currency</p>
+              <ion-icon name="caret-back-outline" class="caret-back"></ion-icon>
+            </button>
+
+            <ul class="submenu-category-list" data-accordion>
+              <li class="submenu-category">
+                <a href="#" class="submenu-title">USD &dollar;</a>
+              </li>
+
+              <li class="submenu-category">
+                <a href="#" class="submenu-title">EUR &euro;</a>
+              </li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <ul class="menu-social-container">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+
+
+
+  <!--
+    - MAIN
+  -->
+
+  <main>
+
+    <!--
+      - BANNER
+    -->
+
+    <div class="banner">
+
+      <div class="container">
+
+        <div class="slider-container has-scrollbar">
+
+          <div class="slider-item">
+          
+            <img src="./assets/images/banner-1.png" alt="School Supplies Sale" class="banner-img">
+          
+            <div class="banner-content" style="
+                background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+                padding: 20px;
+                border-radius: 10px;
+                max-width: 400px; /* optional, controls width */
+                color: #fff; /* default text color to white */
+                text-shadow: 1px 1px 4px rgba(0,0,0,0.7); /* subtle shadow on text */
+            ">
+            
+              <p style="font-weight: bold;">Back-to-School Essentials</p>
+            
+              <h2 class="banner-title" style="color: white;">Discounts for NU Lipa Students!</h2>
+            
+              <p class="banner-text" style="color: white;">
+                Get your notebooks, pens, and more starting at ₱<b>50</b>.00
+              </p>
+            
+              <a href="#" class="banner-btn" style="background-color: blue; color: white;">Shop Now</a>
+            
+            </div>
+
+          
+          </div>
+
+
+          <div class="slider-item">
+
+            <img src="./assets/images/banner-2.jpg" alt="modern sunglasses" class="banner-img">
+
+            <div class="banner-content">
+
+              <p class="banner-subtitle">Trending accessories</p>
+
+              <h2 class="banner-title">Modern sunglasses</h2>
+
+              <p class="banner-text">
+                starting at &dollar; <b>15</b>.00
+              </p>
+
+              <a href="#" class="banner-btn">Shop now</a>
+
+            </div>
+
+          </div>
+
+          <div class="slider-item">
+
+            <img src="./assets/images/banner-3.jpg" alt="new fashion summer sale" class="banner-img">
+
+            <div class="banner-content">
+
+              <p class="banner-subtitle">Sale Offer</p>
+
+              <h2 class="banner-title">New fashion summer sale</h2>
+
+              <p class="banner-text">
+                starting at &dollar; <b>29</b>.99
+              </p>
+
+              <a href="#" class="banner-btn">Shop now</a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+
+
+    <!--
+      - CATEGORY
+    -->
+
+    <div class="category">
+    
+      <div class="container">
+    
+        <div class="category-item-container has-scrollbar">
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/notebook.png" alt="Notebooks" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Notebooks</h3>
+                <p class="category-item-amount">(120)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/products/ballpen.png" alt="Pens & Pencils" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Pens & Pencils</h3>
+                <p class="category-item-amount">(200)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/backpack.png" alt="Backpacks" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Backpacks</h3>
+                <p class="category-item-amount">(85)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/calculator.png" alt="Calculators" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Calculators</h3>
+                <p class="category-item-amount">(45)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/art.png" alt="Art Supplies" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Art Supplies</h3>
+                <p class="category-item-amount">(60)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/folder.png" alt="Folders & Files" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Folders & Files</h3>
+                <p class="category-item-amount">(90)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/stationary.png" alt="Stationery Sets" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">Stationery Sets</h3>
+                <p class="category-item-amount">(70)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+          <div class="category-item">
+            <div class="category-img-box">
+              <img src="./assets/images/icons/supplies.png" alt="School Accessories" width="30">
+            </div>
+            <div class="category-content-box">
+              <div class="category-content-flex">
+                <h3 class="category-item-title">School Accessories</h3>
+                <p class="category-item-amount">(50)</p>
+              </div>
+              <a href="#" class="category-btn" style="color: blue;">Show all</a>
+            </div>
+          </div>
+    
+        </div>
+    
+      </div>
+    
+    </div>
+
+
+
+
+
+
+    <!--
+      - PRODUCT
+    -->
+
+    <div class="product-container">
+
+      <div class="container">
+
+
+        <!--
+          - SIDEBAR
+        -->
+
+        <div class="sidebar  has-scrollbar" data-mobile-menu>
+
+          <div class="sidebar-category">
+
+            <div class="sidebar-top">
+              <h2 class="sidebar-title">Category</h2>
+
+              <button class="sidebar-close-btn" data-mobile-menu-close-btn>
+                <ion-icon name="close-outline"></ion-icon>
+              </button>
+            </div>
+
+            <ul class="sidebar-menu-category-list">
+
+              <li class="sidebar-menu-category">
+
+                <button class="sidebar-accordion-menu" data-accordion-btn>
+
+                  <div class="menu-title-flex">
+                    <img src="./assets/images/icons/unif.png" alt="clothes" width="20" height="20"
+                      class="menu-title-img">
+
+                    <p class="menu-title">Uniforms</p>
+                  </div>
+
+                  <div>
+                    <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                    <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                  </div>
+
+                </button>
+
+                <ul class="sidebar-submenu-category-list" data-accordion>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Traditional Uniform</p>
+                      <data value="300" class="stock" title="Available Stock">300</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Pants</p>
+                      <data value="60" class="stock" title="Available Stock">60</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">NU Shirt Merch</p>
+                      <data value="50" class="stock" title="Available Stock">50</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Tourism Uniform</p>
+                      <data value="87" class="stock" title="Available Stock">87</data>
+                    </a>
+                  </li>
+
+                </ul>
+
+              </li>
+
+              <li class="sidebar-menu-category">
+
+                <button class="sidebar-accordion-menu" data-accordion-btn>
+
+                  <div class="menu-title-flex">
+                    <img src="./assets/images/icons/shoes.svg" alt="footwear" class="menu-title-img" width="20"
+                      height="20">
+
+                    <p class="menu-title">Footwear</p>
+                  </div>
+
+                  <div>
+                    <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                    <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                  </div>
+
+                </button>
+
+                <ul class="sidebar-submenu-category-list" data-accordion>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Black Shoes</p>
+                      <data value="45" class="stock" title="Available Stock">45</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Sports Wear</p>
+                      <data value="75" class="stock" title="Available Stock">75</data>
+                    </a>
+                  </li>
+
+                </ul>
+
+              </li>
+
+              <li class="sidebar-menu-category">
+
+                <button class="sidebar-accordion-menu" data-accordion-btn>
+
+                  <div class="menu-title-flex">
+                    <img src="./assets/images/icons/supplies.png" alt="clothes" class="menu-title-img" width="20"
+                      height="20">
+
+                    <p class="menu-title">School Supplies</p>
+                  </div>
+
+                  <div>
+                    <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                    <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                  </div>
+
+                </button>
+
+                <ul class="sidebar-submenu-category-list" data-accordion>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Notebooks</p>
+                      <data value="46" class="stock" title="Available Stock">46</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Pencil and Pen</p>
+                      <data value="73" class="stock" title="Available Stock">73</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Calculator</p>
+                      <data value="61" class="stock" title="Available Stock">61</data>
+                    </a>
+                  </li>
+
+                </ul>
+
+              </li>
+
+
+              <li class="sidebar-menu-category">
+
+                <button class="sidebar-accordion-menu" data-accordion-btn>
+
+                  <div class="menu-title-flex">
+                    <img src="./assets/images/icons/backpack.png" alt="bags" class="menu-title-img" width="20" height="20">
+
+                    <p class="menu-title">Backpacks</p>
+                  </div>
+
+                  <div>
+                    <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                    <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                  </div>
+
+                </button>
+
+                <ul class="sidebar-submenu-category-list" data-accordion>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">School bag</p>
+                      <data value="62" class="stock" title="Available Stock">62</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Backpack</p>
+                      <data value="35" class="stock" title="Available Stock">35</data>
+                    </a>
+                  </li>
+
+                  <li class="sidebar-submenu-category">
+                    <a href="#" class="sidebar-submenu-title">
+                      <p class="product-name">Sports Bag</p>
+                      <data value="80" class="stock" title="Available Stock">80</data>
+                    </a>
+                  </li>
+
+                </ul>
+
+              </li>
+
+            </ul>
+
+          </div>
+
+          <div class="product-showcase">
+
+            <h3 class="showcase-heading">best sellers</h3>
+
+            <div class="showcase-wrapper">
+
+              <div class="showcase-container">
+
+                <div class="showcase">
+
+                  <a href="#" class="showcase-img-box">
+                    <img src="./assets/images/icons/notebook.png" alt="baby fabric shoes" width="75" height="75"
+                      class="showcase-img">
+                  </a>
+
+                  <div class="showcase-content">
+
+                    <a href="#">
+                      <h4 class="showcase-title">Notebooks</h4>
+                    </a>
+
+                    <div class="showcase-rating">
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                    </div>
+
+                    <div class="price-box">
+                      <del>₱199.00</del>
+                      <p class="price" style="color: blue;">₱150.00</p>
+                    </div>
+
+                  </div>
+
+                </div>
+
+                <div class="showcase">
+
+                  <a href="#" class="showcase-img-box">
+                    <img src="./assets/images/products/2.jpg" alt="men's hoodies t-shirt" class="showcase-img"
+                      width="75" height="75">
+                  </a>
+
+                  <div class="showcase-content">
+
+                    <a href="#">
+                      <h4 class="showcase-title">NU Merch</h4>
+                    </a>
+                    <div class="showcase-rating">
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star-half-outline"></ion-icon>
+                    </div>
+
+                    <div class="price-box">
+                      <del>₱1,770.00</del>
+                      <p class="price" style="color: blue;">₱799.00</p>
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="product-box">
+
+          <!--
+            - PRODUCT MINIMAL
+          -->
+
+          <div class="product-minimal">
+
+            <div class="product-showcase">
+            
+              <h2 class="title">New Arrivals</h2>
+            
+              <div class="showcase-wrapper has-scrollbar">
+            
+                <div class="showcase-container">
+            
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/rulednotebook.png" alt="College Ruled Notebook" width="70"
+                        class="showcase-img">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">College Ruled Notebook</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Notebooks</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱75.00</p>
+                        <del>₱100.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/ballpoint.png" alt="Ballpoint Pen Set" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">Ballpoint Pen Set</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Pens & Pencils</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱150.00</p>
+                        <del>₱200.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/backpack.png" alt="Canvas Backpack" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">Canvas Backpack</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Backpacks</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱950.00</p>
+                        <del>₱1,200.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/scientific.png" alt="Scientific Calculator" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">Scientific Calculator</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Calculators</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱450.00</p>
+                        <del>₱500.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                </div>
+            
+              </div>
+            
+            </div>
+
+
+<div class="product-showcase">
+
+  <h2 class="title">Trending</h2>
+
+  <div class="showcase-wrapper has-scrollbar">
+
+    <div class="showcase-container">
+
+      <!-- Men's Black Shoes -->
+      <div class="showcase">
+        <a href="#" class="showcase-img-box">
+          <img src="./assets/images/products/blackshoesmen.png" alt="Men's Black Formal Shoes" class="showcase-img"
+            width="70">
+        </a>
+        <div class="showcase-content">
+          <a href="#">
+            <h4 class="showcase-title">Men's Black Formal Shoes</h4>
+          </a>
+          <a href="#" class="showcase-category">Men's Shoes</a>
+          <div class="price-box">
+            <p class="price" style="color: blue;">₱2,500.00</p>
+            <del>₱3,000.00</del>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase">
+        <a href="#" class="showcase-img-box">
+          <img src="./assets/images/products/loafer.png" alt="Men's Black Loafers" class="showcase-img" width="70">
+        </a>
+        <div class="showcase-content">
+          <a href="#">
+            <h4 class="showcase-title">Men's Black Loafers</h4>
+          </a>
+          <a href="#" class="showcase-category">Men's Shoes</a>
+          <div class="price-box">
+            <p class="price" style="color: blue;">₱2,800.00</p>
+            <del>₱3,200.00</del>
+          </div>
+        </div>
+      </div>
+
+      <!-- Women's Black Shoes -->
+      <div class="showcase">
+        <a href="#" class="showcase-img-box">
+          <img src="./assets/images/products/flats.png" alt="Women's Black Flats" class="showcase-img"
+            width="70">
+        </a>
+        <div class="showcase-content">
+          <a href="#">
+            <h4 class="showcase-title">Women's Black Flats</h4>
+          </a>
+          <a href="#" class="showcase-category">Women's Shoes</a>
+          <div class="price-box">
+            <p class="price" style="color: blue;">₱2,200.00</p>
+            <del>₱2,600.00</del>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase">
+        <a href="#" class="showcase-img-box">
+          <img src="./assets/images/products/heels.png" alt="Women's Black Heels" class="showcase-img" width="70">
+        </a>
+        <div class="showcase-content">
+          <a href="#">
+            <h4 class="showcase-title">Women's Black Heels</h4>
+          </a>
+          <a href="#" class="showcase-category">Women's Shoes</a>
+          <div class="price-box">
+            <p class="price" style="color: blue;">₱2,700.00</p>
+            <del>₱3,000.00</del>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+            <div class="product-showcase">
+            
+              <h2 class="title">Top Rated</h2>
+            
+              <div class="showcase-wrapper has-scrollbar">
+            
+                <div class="showcase-container">
+            
+                  <!-- NU Lipa Jacket -->
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/nulpjacket.png" alt="NU Lipa Jacket" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">NU Lipa Jacket</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Jackets</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱1,200.00</p>
+                        <del>₱1,500.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <!-- NU Lipa T-Shirt -->
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/nulpshirt.png" alt="NU Lipa T-Shirt" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">NU Lipa T-Shirt</h4>
+                      </a>
+                      <a href="#" class="showcase-category">T-Shirts</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱650.00</p>
+                        <del>₱800.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <!-- NU Lipa Hoodie -->
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/nulphoodies.png" alt="NU Lipa Hoodie" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">NU Lipa Hoodie</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Hoodies</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱1,500.00</p>
+                        <del>₱1,800.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                  <!-- NU Lipa Cap -->
+                  <div class="showcase">
+                    <a href="#" class="showcase-img-box">
+                      <img src="./assets/images/products/nulpcap.png" alt="NU Lipa Cap" class="showcase-img" width="70">
+                    </a>
+                    <div class="showcase-content">
+                      <a href="#">
+                        <h4 class="showcase-title">NU Lipa Cap</h4>
+                      </a>
+                      <a href="#" class="showcase-category">Accessories</a>
+                      <div class="price-box">
+                        <p class="price" style="color: blue;">₱350.00</p>
+                        <del>₱500.00</del>
+                      </div>
+                    </div>
+                  </div>
+            
+                </div>
+            
+              </div>
+            
+            </div>
+
+
+          </div>
+
+
+
+          <!--
+            - PRODUCT FEATURED
+          -->
+
+          <div class="product-featured">
+          
+            <h2 class="title">Deal of the day</h2>
+          
+            <div class="showcase-wrapper has-scrollbar">
+          
+              <div class="showcase-container">
+          
+                <div class="showcase">
+          
+                  <div class="showcase-banner">
+                    <img src="./assets/images/products/nulpcap.png" alt="NU Lipa Cap" class="showcase-img">
+                  </div>
+          
+                  <div class="showcase-content">
+          
+                    <!-- Rating -->
+                    <div class="showcase-rating">
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon>
+                      <ion-icon name="star-outline"></ion-icon>
+                      <ion-icon name="star-outline"></ion-icon>
+                    </div>
+          
+                    <!-- Title -->
+                    <a href="#">
+                      <h3 class="showcase-title">NU Lipa Cap</h3>
+                    </a>
+          
+                    <!-- Description -->
+                    <p class="showcase-desc">
+                      Stylish and comfortable black NU Lipa cap for students. Perfect for school events, casual wear, and outdoor
+                      activities.
+                    </p>
+          
+                    <!-- Price -->
+                    <div class="price-box">
+                      <p class="price" style="color: blue;">₱450.00</p>
+                      <del>₱600.00</del>
+                    </div>
+          
+                    <!-- Add to cart button -->
+                    <button class="add-cart-btn" style="background-color: blue; color: white;">add to cart</button>
+          
+                    <!-- Sold / Available status -->
+                    <div class="showcase-status">
+                      <div class="wrapper">
+                        <p>
+                          already sold: <b>15</b>
+                        </p>
+                        <p>
+                          available: <b>35</b>
+                        </p>
+                      </div>
+                      <div class="showcase-status-bar"></div>
+                    </div>
+          
+                    <!-- Countdown -->
+                    <div class="countdown-box">
+                      <p class="countdown-desc">
+                        Hurry Up! Offer ends in:
+                      </p>
+          
+                      <div class="countdown">
+          
+                        <div class="countdown-content">
+                          <p class="display-number">2</p>
+                          <p class="display-text">Days</p>
+                        </div>
+          
+                        <div class="countdown-content">
+                          <p class="display-number">12</p>
+                          <p class="display-text">Hours</p>
+                        </div>
+          
+                        <div class="countdown-content">
+                          <p class="display-number">30</p>
+                          <p class="display-text">Min</p>
+                        </div>
+          
+                        <div class="countdown-content">
+                          <p class="display-number">00</p>
+                          <p class="display-text">Sec</p>
+                        </div>
+          
+                      </div>
+          
+                    </div>
+          
+                  </div>
+          
+                </div>
+          
+              </div>
+          
+            </div>
+          
+          </div>
+
+
+
+
+          <!--
+            - PRODUCT GRID
+          -->
+
+          <div class="product-main">
+
+            <h2 class="title">New Products</h2>
+
+            <div class="product-grid">
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/products/nulpjacket.png" alt="NU Lipa Jacket" width="300" class="product-img default">
+                  <img src="./assets/images/products/nulphoodies.png" alt="NU Lipa Jacket" width="300" class="product-img hover">
+              
+                  <p class="showcase-badge">15%</p>
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Jackets</a>
+                  <a href="#">
+                    <h3 class="showcase-title">NU Lipa Jacket</h3>
+                  </a>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱1,200.00</p>
+                    <del>₱1,500.00</del>
+                  </div>
+                </div>
+              
+              </div>
+              
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/products/nulpshirt.png" alt="NU Lipa T-Shirt" class="product-img default" width="300">
+                  <img src="./assets/images/products/nulpshirt2.png" alt="NU Lipa T-Shirt" class="product-img hover" width="300">
+              
+                  <p class="showcase-badge angle black">Sale</p>
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">T-Shirts</a>
+                  <h3>
+                    <a href="#" class="showcase-title">NU Lipa T-Shirt</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱650.00</p>
+                    <del>₱800.00</del>
+                  </div>
+                </div>
+              
+              </div>
+
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/products/scientific.png" alt="Scientific Calculator" class="product-img default"
+                    width="300">
+                  <img src="./assets/images/products/scientific2.png" alt="Scientific Calculator" class="product-img hover" width="300">
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Calculator</a>
+                  <h3>
+                    <a href="#" class="showcase-title">Scientific Calculator</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱650.00</p>
+                    <del>₱800.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+              
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/products/blackshoesmen.png" alt="Traditional Black Shoes - Men" class="product-img default"
+                    width="300">
+                  <img src="./assets/images/products/flats.png" alt="Traditional Black Shoes - Men" class="product-img hover"
+                    width="300">
+              
+                  <p class="showcase-badge angle black">New</p>
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Shoes</a>
+                  <h3>
+                    <a href="#" class="showcase-title">Traditional Black Shoes</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱1,100.00</p>
+                    <del>₱1,350.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/icons/notebook.png" alt="NU Lipa Notebook" class="product-img default" width="300">
+                  <img src="./assets/images/products/notebooknulp.png" alt="NU Lipa Notebook" class="product-img hover" width="300">
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Notebook</a>
+                  <h3>
+                    <a href="#" class="showcase-title">NU Lipa Notebook</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱120.00</p>
+                    <del>₱150.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/products/ballpen.png" alt="NU Lipa Pencils & Pens Set" class="product-img default"
+                    width="300">
+                  <img src="./assets/images/products/ballpoint.png" alt="NU Lipa Pencils & Pens Set" class="product-img hover"
+                    width="300">
+              
+                  <p class="showcase-badge angle black">Sale</p>
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Pencils & Pens</a>
+                  <h3>
+                    <a href="#" class="showcase-title">NU Lipa Pencils & Pens Set</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱85.00</p>
+                    <del>₱120.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/icons/art.png" alt=NU Lipa Art Materials Set" class="product-img default"
+                    width="300">
+                  <img src="./assets/images/products/art.png" alt="NU Lipa Art Materials Set" class="product-img hover"
+                    width="300">
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Art Materials</a>
+              
+                  <h3>
+                    <a href="#" class="showcase-title">NU Lipa Complete Art Materials Set</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱350.00</p>
+                    <del>₱420.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+
+
+              <div class="showcase">
+              
+                <div class="showcase-banner">
+                  <img src="./assets/images/icons/folder.png" alt="Folders and Envelopes Set" class="product-img default"
+                    width="300">
+                  <img src="./assets/images/products/envelope.png" alt="Folders and Envelopes Set" class="product-img hover"
+                    width="300">
+              
+                  <p class="showcase-badge angle black">Sale</p>
+              
+                  <div class="showcase-actions">
+                    <button class="btn-action">
+                      <ion-icon name="heart-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="repeat-outline"></ion-icon>
+                    </button>
+              
+                    <button class="btn-action">
+                      <ion-icon name="bag-add-outline"></ion-icon>
+                    </button>
+                  </div>
+                </div>
+              
+                <div class="showcase-content">
+                  <a href="#" class="showcase-category" style="color: blue;">Folders & Envelopes</a>
+              
+                  <h3>
+                    <a href="#" class="showcase-title">NU Lipa Document Folders and Envelopes Set</a>
+                  </h3>
+              
+                  <div class="showcase-rating">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+              
+                  <div class="price-box">
+                    <p class="price">₱120.00</p>
+                    <del>₱150.00</del>
+                  </div>
+              
+                </div>
+              
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+
+
+    <!--
+      - TESTIMONIALS, CTA & SERVICE
+    -->
+
+    <div>
+
+      <div class="container">
+
+        <div class="testimonials-box">
+
+          <!--
+            - TESTIMONIALS
+          -->
+
+          <div class="testimonial">
+          
+            <h2 class="title">Testimonials</h2>
+          
+            <div class="testimonial-card">
+          
+              <img src="./assets/images/tristan.png" alt="tristan" class="testimonial-banner" width="80" height="80">
+          
+              <p class="testimonial-name">Tristan Tipan</p>
+          
+              <p class="testimonial-title">NU Lipa Student – BSIT</p>
+          
+              <img src="./assets/images/icons/quotes.svg" alt="quotation" class="quotation-img" width="26">
+          
+              <p class="testimonial-desc">
+                “NU Essentials made my back-to-school shopping so much easier! All the supplies I needed—from notebooks to art
+                materials—were available and affordable. The student discount really helped me save!”
+              </p>
+          
+            </div>
+          
+          </div>
+
+
+
+
+          <!--
+            - CTA
+          -->
+          
+          <div class="cta-container">
+          
+            <img src="./assets/images/cta-banner.jpg" alt="Back to School Essentials" class="cta-banner">
+          
+            <a href="#" class="cta-content">
+          
+              <p class="discount">Up to 25% Off</p>
+          
+              <h2 class="cta-title">Back-to-School Collection</h2>
+          
+              <p class="cta-text">Starting @ ₱50</p>
+          
+              <button class="cta-btn">Shop Now</button>
+          
+            </a>
+          
+          </div>
+
+
+
+
+        <!--
+          - SERVICE
+        -->
+        
+        <div class="service">
+        
+          <h2 class="title">Our Services</h2>
+        
+          <div class="service-container">
+        
+            <a href="#" class="service-item">
+        
+              <div class="service-icon">
+                <ion-icon name="school-outline" style="color: blue;"></ion-icon>
+              </div>
+        
+              <div class="service-content">
+        
+                <h3 class="service-title">Campus Delivery</h3>
+                <p class="service-desc">Free for NU Lipa Students</p>
+        
+              </div>
+        
+            </a>
+        
+            <a href="#" class="service-item">
+        
+              <div class="service-icon">
+                <ion-icon name="time-outline" style="color: blue;"></ion-icon>
+              </div>
+        
+              <div class="service-content">
+        
+                <h3 class="service-title">Next-Day Pick Up</h3>
+                <p class="service-desc">Available at NU Lipa Campus Store</p>
+        
+              </div>
+        
+            </a>
+        
+            <a href="#" class="service-item">
+        
+              <div class="service-icon">
+                <ion-icon name="chatbubbles-outline" style="color: blue;"></ion-icon>
+              </div>
+        
+              <div class="service-content">
+        
+                <h3 class="service-title">Student Support</h3>
+                <p class="service-desc">Open 8AM - 8PM (Mon–Sat)</p>
+        
+              </div>
+        
+            </a>
+        
+            <a href="#" class="service-item">
+        
+              <div class="service-icon">
+                <ion-icon name="refresh-outline" style="color: blue;"></ion-icon>
+              </div>
+        
+              <div class="service-content">
+        
+                <h3 class="service-title">Easy Returns</h3>
+                <p class="service-desc">7-Day Replacement Policy</p>
+        
+              </div>
+        
+            </a>
+        
+            <a href="#" class="service-item">
+        
+              <div class="service-icon">
+                <ion-icon name="card-outline" style="color: blue;"></ion-icon>
+              </div>
+        
+              <div class="service-content">
+        
+                <h3 class="service-title">Exclusive Student Discounts</h3>
+                <p class="service-desc">Up to 30% Off on School Essentials</p>
+        
+              </div>
+        
+            </a>
+        
+          </div>
+        
+        </div>
+
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+  </main>
+
+
+
+
+<!--
+  - FOOTER
+-->
+
+<footer>
+
+  <div class="footer-category">
+
+    <div class="container">
+
+      <h2 class="footer-category-title" style="color: gold;">Product Directory</h2>
+
+      <div class="footer-category-box">
+        <h3 class="category-box-title">School Essentials :</h3>
+
+        <a href="#" class="footer-category-link">Notebooks</a>
+        <a href="#" class="footer-category-link">Pads & Papers</a>
+        <a href="#" class="footer-category-link">Pens & Pencils</a>
+        <a href="#" class="footer-category-link">Calculators</a>
+        <a href="#" class="footer-category-link">Folders & Envelopes</a>
+        <a href="#" class="footer-category-link">Art Materials</a>
+      </div>
+
+      <div class="footer-category-box">
+        <h3 class="category-box-title">Uniforms & Apparel :</h3>
+
+        <a href="#" class="footer-category-link">NU Lipa T-Shirt</a>
+        <a href="#" class="footer-category-link">PE Uniform</a>
+        <a href="#" class="footer-category-link">Black Shoes</a>
+        <a href="#" class="footer-category-link">ID Lanyards</a>
+        <a href="#" class="footer-category-link">School Bags</a>
+        <a href="#" class="footer-category-link">Caps & Jackets</a>
+      </div>
+
+      <div class="footer-category-box">
+        <h3 class="category-box-title">Office & Tech :</h3>
+
+        <a href="#" class="footer-category-link">Printers & Ink</a>
+        <a href="#" class="footer-category-link">USB Drives</a>
+        <a href="#" class="footer-category-link">Laptops & Accessories</a>
+        <a href="#" class="footer-category-link">Headphones</a>
+        <a href="#" class="footer-category-link">Keyboards</a>
+      </div>
+
+      <div class="footer-category-box">
+        <h3 class="category-box-title">Personal Care :</h3>
+
+        <a href="#" class="footer-category-link">Hand Sanitizers</a>
+        <a href="#" class="footer-category-link">Face Masks</a>
+        <a href="#" class="footer-category-link">Tissues & Wipes</a>
+        <a href="#" class="footer-category-link">Perfumes</a>
+        <a href="#" class="footer-category-link">Toiletries</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer-nav">
+
+    <div class="container">
+
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <h2 class="nav-title" style="color: gold;">Popular Categories</h2>
+        </li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">School Supplies</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Uniforms</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Art Materials</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Tech Accessories</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Personal Care</a></li>
+      </ul>
+
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <h2 class="nav-title" style="color: gold;">About NU Essentials</h2>
+        </li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">About Us</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Our Mission</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Campus Delivery</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Return Policy</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Student Discounts</a></li>
+      </ul>
+
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <h2 class="nav-title" style="color: gold;">Help & Support</h2>
+        </li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">FAQs</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Contact Support</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Shipping Info</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Track Order</a></li>
+        <li class="footer-nav-item"><a href="#" class="footer-nav-link">Feedback</a></li>
+      </ul>
+
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <h2 class="nav-title" style="color: gold;">Contact</h2>
+        </li>
+
+        <li class="footer-nav-item flex">
+          <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+          <address class="content">
+            NU Lipa Campus, JP Laurel Highway, Lipa City, Batangas
+          </address>
+        </li>
+
+        <li class="footer-nav-item flex">
+          <div class="icon-box"><ion-icon name="call-outline"></ion-icon></div>
+          <a href="tel:+639123456789" class="footer-nav-link">+63 912 345 6789</a>
+        </li>
+
+        <li class="footer-nav-item flex">
+          <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+          <a href="mailto:support@nuessentials.com" class="footer-nav-link">support@nuessentials.com</a>
+        </li>
+      </ul>
+
+      <ul class="footer-nav-list">
+        <li class="footer-nav-item">
+          <h2 class="nav-title">Follow Us</h2>
+        </li>
+        <li>
+          <ul class="social-link">
+            <li class="footer-nav-item">
+              <a href="#" class="footer-nav-link"><ion-icon name="logo-facebook"></ion-icon></a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#" class="footer-nav-link"><ion-icon name="logo-instagram"></ion-icon></a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#" class="footer-nav-link"><ion-icon name="logo-twitter"></ion-icon></a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="#" class="footer-nav-link"><ion-icon name="logo-tiktok"></ion-icon></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <img src="./assets/images/payment.png" alt="payment methods" class="payment-img">
+      <p class="copyright">
+        Copyright &copy; <a href="#">NU Essentials</a> | All rights reserved 2025
+      </p>
+    </div>
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
